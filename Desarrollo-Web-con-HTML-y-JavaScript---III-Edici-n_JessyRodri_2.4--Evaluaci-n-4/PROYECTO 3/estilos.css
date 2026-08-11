@@ -1,0 +1,35 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+    text-align: center;
+    background-color: #faf9f9;
+}
+
+.adaptativa-porcentaje-1 {
+    width: 70%;
+}
+
+.adaptativa-porcentaje-2 {
+    width: 50%;
+}
+
+#resumen {
+    display: none;
+}
+
+@media (min-width: 600px) {
+    #resumen {
+        display: block;
+    }
+    body, h1, h2, h3, .subtitulo {
+        font-size: 16px;
+        color: red;
+    }
+}
+
+@media (min-width: 900px) {
+    body, h1, h2, h3, .subtitulo {
+        font-size: 14px;
+        color: black;
+    }
+}
